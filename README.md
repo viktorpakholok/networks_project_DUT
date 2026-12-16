@@ -1,5 +1,11 @@
 # networks_project_DUT
 
+## Motivation
+
+## High-level solution
+
+## What we have managed to do?
+
 ## Connection to the server
 ### Setup wireguard
 ```
