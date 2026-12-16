@@ -1,6 +1,8 @@
 # networks_project_DUT
+The idea of our project is to allow to use a physical device in a virtual topology.
 
 ## Motivation
+In a lot of cases one would find it useful to be able to test some new device without having to build or buy the whole infrustructure
 
 ## High-level solution
 
