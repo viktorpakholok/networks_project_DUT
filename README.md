@@ -20,3 +20,27 @@ sudo wg
 ```
 sudo ip route add <network-address> via <wg ip-address>
 ```
+
+## Setup containerlab
+### Download containerlab
+```
+echo "deb [trusted=yes] https://netdevops.fury.site/apt/ /" | \
+sudo tee /etc/apt/sources.list.d/netdevops.list
+
+sudo apt update && sudo apt install containerlab
+```
+
+### Download docker
+```
+./setup_scripts/install_docker.sh
+```
+
+### Launch containerlab
+```
+mkdir ~/clab-quickstart 
+cd ~/clab-quickstart
+curl -LO https://raw.githubusercontent.com/srl-labs/containerlab/main/lab-examples/srlceos01/srlceos01.clab.yml
+
+sudo containerlab deploy
+```
+First download configuration for the virtual topology, then launch the containerlab. Before that check that requested images are present.
